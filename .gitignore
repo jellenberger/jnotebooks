@@ -1,0 +1,19 @@
+# Virtual Environment (uv)
+.venv/
+.python-version
+
+# Jupyter Notebook checkpoints & state
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS-specific clutter
+.DS_Store
+Thumbs.db
